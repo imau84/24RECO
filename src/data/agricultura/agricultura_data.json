@@ -2,9 +2,9 @@
   "meta": {
     "sursa": "Bursa Română de Mărfuri (BRM)",
     "url": "https://brm.ro/cotatii-cereale/",
-    "actualizat": "S46 12-18 noiembrie 2026",
+    "actualizat": "S47 19-25 noiembrie 2026",
     "frecventa": "saptamanal",
-    "ultima_rulare": "2026-11-23"
+    "ultima_rulare": "2026-11-30"
   },
   "saptamani": [
     {
@@ -621,6 +621,20 @@
         "VEST": 1103,
         "EST": 1111,
         "SUD": 1054
+      }
+    },
+    {
+      "nr": 47,
+      "label": "19-25 noiembrie 2026",
+      "grau": {
+        "VEST": 1077,
+        "EST": 1178,
+        "SUD": 1013
+      },
+      "porumb": {
+        "VEST": 1088,
+        "EST": 1050,
+        "SUD": 985
       }
     }
   ]
