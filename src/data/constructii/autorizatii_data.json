@@ -6,8 +6,8 @@
     "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_m/default/table?lang=en",
     "unitate": "Indice, 2021 = 100 (suprafață utilă autorizată)",
     "frecventa": "lunar",
-    "perioada": "2019-01 - 2026-09",
-    "data_extragerii": "2026-11-22 13:51"
+    "perioada": "2019-01 - 2026-10",
+    "data_extragerii": "2026-12-22 13:16"
   },
   "luni": [
     {
@@ -22,7 +22,7 @@
       "total": 79.7,
       "rezidentiale": 71.4,
       "nerezidentiale": 110.9,
-      "ue27": 82.4
+      "ue27": 82.3
     },
     {
       "perioada": "2019-03",
@@ -330,7 +330,7 @@
       "total": 99.3,
       "rezidentiale": 88.9,
       "nerezidentiale": 138.3,
-      "ue27": 91.1
+      "ue27": 91.0
     },
     {
       "perioada": "2022-11",
@@ -526,7 +526,7 @@
       "total": 68.5,
       "rezidentiale": 59.5,
       "nerezidentiale": 102.0,
-      "ue27": 74.3
+      "ue27": 74.4
     },
     {
       "perioada": "2025-03",
@@ -582,7 +582,7 @@
       "total": 85.7,
       "rezidentiale": 83.2,
       "nerezidentiale": 95.1,
-      "ue27": 87.4
+      "ue27": 87.5
     },
     {
       "perioada": "2025-11",
@@ -617,14 +617,14 @@
       "total": 103.0,
       "rezidentiale": 70.8,
       "nerezidentiale": 222.9,
-      "ue27": 93.4
+      "ue27": 93.5
     },
     {
       "perioada": "2026-04",
       "total": 87.3,
       "rezidentiale": 84.4,
       "nerezidentiale": 98.2,
-      "ue27": 81.4
+      "ue27": 81.5
     },
     {
       "perioada": "2026-05",
@@ -638,27 +638,34 @@
       "total": 97.0,
       "rezidentiale": 96.5,
       "nerezidentiale": 99.1,
-      "ue27": 94.4
+      "ue27": 94.5
     },
     {
       "perioada": "2026-07",
       "total": 79.1,
       "rezidentiale": 70.5,
       "nerezidentiale": 111.2,
-      "ue27": 86.3
+      "ue27": 86.5
     },
     {
       "perioada": "2026-08",
       "total": 78.5,
       "rezidentiale": 71.4,
       "nerezidentiale": 105.0,
-      "ue27": null
+      "ue27": 73.4
     },
     {
       "perioada": "2026-09",
       "total": 72.3,
       "rezidentiale": 67.3,
       "nerezidentiale": 91.0,
+      "ue27": null
+    },
+    {
+      "perioada": "2026-10",
+      "total": 51.5,
+      "rezidentiale": 49.5,
+      "nerezidentiale": 59.0,
       "ue27": null
     }
   ]
